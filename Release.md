@@ -46,3 +46,6 @@ For deploying the latest changes on a branch `other than master`:
    $ git push heroku branchName:master
    ```
 As mentioned before, Heroku makes deployments by the manage of the project with git. What ***_branchName:master_*** does is to state that whatever the content of _branchName_ is, it will be pushed to Heroku's master branch in order to deploy it. 
+
+## Links
+* For more information about releases with Heroku visit the [Heroku's Deployment Category.](https://devcenter.heroku.com/categories/deployment) 
