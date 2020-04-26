@@ -16,7 +16,7 @@
 ### Do this for first time deploys
 1. Create the heroku project locally:
    ```bash
-   $ heroku Create
+   $ heroku create
    ```
 This command will give you two links like the following example:
 
