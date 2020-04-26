@@ -22,7 +22,7 @@ Heroku uses git to deploy the content of the project, so in order to update the 
    ```bash
    $ git commit -m "This is an example"
    ```
-For deploying the latest changes on the `master branch`:
+For deploying the latest changes on `master branch`:
    ```bash
    $ git push heroku master
    ```
