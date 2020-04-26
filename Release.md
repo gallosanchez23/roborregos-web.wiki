@@ -20,9 +20,9 @@
    ```
 This command will give you two links like the following example:
 
-https://link_example.herokuapp.com | https://git.heroku.com/link_example.git
+* https://link_example.herokuapp.com | https://git.heroku.com/link_example.git
 
-2. Run the following command changing ´https://git.heroku.com/link_example.git´ with the link provided by heroku: 
+2. Run the following command changing "https://git.heroku.com/link_example.git" with the link provided by heroku: 
    ```bash
    $ git remote add heroku https://git.heroku.com/link_example.git
    ```
