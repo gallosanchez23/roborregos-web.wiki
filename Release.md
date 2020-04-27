@@ -9,7 +9,7 @@
    ```bash
    $ cd roborregos-web
    ```
-2. Run the following command an login with the RoBorregos team heroku acount: 
+2. Run the following command and login with the RoBorregos team heroku acount: 
    ```bash
    $ heroku login
    ```
