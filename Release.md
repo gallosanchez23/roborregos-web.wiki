@@ -13,7 +13,7 @@
    ```bash
    $ heroku login
    ```
-### Do this for first time deploys
+### For first time deploys
 1. Create the heroku project locally:
    ```bash
    $ heroku create
@@ -27,7 +27,7 @@ This command will give you two links like the following example:
    ```bash
    $ git remote add heroku https://git.heroku.com/link_example.git
    ```
-### If the project is already created
+### For deployment and/or updates
 Heroku uses git to deploy the content of the project, so in order to update the deploy with the latest changes you will need to run the following commands: 
 1. Add the latest changes:
    ```bash
