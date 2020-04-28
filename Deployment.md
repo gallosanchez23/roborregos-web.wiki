@@ -1,4 +1,4 @@
-## Release instructions for Heroku server.
+## Deployment instructions for Heroku server.
 
 ### Requisites
 * Login to [Heroku](https://dashboard.heroku.com/) with the Roborregos Team Account.
